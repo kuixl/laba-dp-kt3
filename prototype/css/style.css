@@ -414,7 +414,7 @@ main :focus-visible { scroll-margin-block: 92px 20px; }
   .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 40px; }
   .steps::before { display: none; }
-  .people { grid-template-columns: 1fr; }
+  .people { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 860px) {
   .nav__links { display: none; }
@@ -437,7 +437,9 @@ main :focus-visible { scroll-margin-block: 92px 20px; }
   .step { display: grid; grid-template-columns: 64px 1fr; column-gap: 16px; }
   .step__dot { width: 64px; height: 64px; font-size: 30px; grid-row: span 2; margin: 0; }
   .facts div { border-radius: var(--r-md); }
-  .person { grid-template-columns: 96px 1fr; }
+  .person { grid-template-columns: clamp(56px, 22vw, 96px) minmax(0, 1fr); gap: clamp(10px, 3vw, 16px); }
+  .person h3 { font-size: clamp(20px, 6vw, 28px); }
+  .person > div { min-width: 0; overflow-wrap: anywhere; }
   .foot__copy { margin-left: 0; width: 100%; }
   .cta-band .btn { width: 100%; }
 }
