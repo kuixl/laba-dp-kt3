@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Страница работы - ЛАБА</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/project.css">
+</head>
+<body>
+<a class="skip" href="#main">Перейти к содержанию</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-star" viewBox="0 0 100 100"><polygon points="50,8 61,38 93,38 67,57 77,89 50,70 23,89 33,57 7,38 39,38" fill="currentColor" stroke="currentColor" stroke-width="10" stroke-linejoin="round"/></symbol>
+    <symbol id="i-cloud" viewBox="0 0 300 140"><g fill="#fff"><circle cx="70" cy="85" r="55"/><circle cx="140" cy="62" r="62"/><circle cx="215" cy="80" r="52"/><circle cx="262" cy="98" r="38"/><rect x="70" y="80" width="192" height="60"/></g></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><rect x="6" y="5" width="4" height="14" rx="1.5" fill="currentColor"/><rect x="14" y="5" width="4" height="14" rx="1.5" fill="currentColor"/></symbol>
+    <symbol id="i-out" viewBox="0 0 24 24"><path d="M9 5h10v10M19 5 6 18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </defs>
+</svg>
+
+<header class="nav" data-nav>
+  <a class="nav__logo" href="index.html" aria-label="ЛАБА — на главную"><span class="wordmark" aria-hidden="true"></span></a>
+  <nav class="nav__links" aria-label="Разделы">
+    <a href="index.html#who">Кому</a>
+    <a href="works.html">Работы</a>
+    <a href="index.html#how">Этапы работы</a>
+    <a href="index.html#faq">Вопросы</a>
+  </nav>
+  <a class="btn btn--hot btn--sm" href="brief.html" data-stars>Обсудить проект</a>
+</header>
+<p class="demo-notice">Учебный прототип. Все примеры вымышлены.</p>
+
+<main id="main" class="project-main">
+  <section class="work-head" aria-labelledby="work-title">
+    <a class="project-return" href="works.html" data-catalog-return>← К работам</a>
+    <div data-case><h1 id="work-title">Работа</h1><p>Для просмотра этой работы нужен JavaScript.</p></div>
+  </section>
+</main>
+<footer class="foot">
+  <div class="eq-strip" aria-hidden="true" data-eq="strip"></div>
+  <div class="foot__row">
+    <a class="foot__logo" href="index.html" aria-label="ЛАБА — на главную"><span class="wordmark wordmark--paper" aria-hidden="true"></span></a>
+    <nav class="foot__links" aria-label="Подвал">
+      <a href="works.html">Все работы</a>
+      <a href="index.html#how">Этапы работы</a>
+      <a href="brief.html">Обсудить проект</a>
+    </nav>
+    <p class="foot__copy">ЛАБА · учебный прототип</p>
+  </div>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/project.js"></script>
+</body>
+</html>

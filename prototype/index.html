@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'none'">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ЛАБА — учебный прототип музыкальной студии</title>
+  <meta name="description" content="Учебный прототип музыкальной студии ЛАБА: вымышленные работы, демобриф и музыкальная лаборатория.">
+  <meta name="theme-color" content="#9CECFB">
+  <meta property="og:title" content="ЛАБА — учебный прототип">
+  <meta property="og:description" content="Вымышленные примеры, демобриф и музыкальная лаборатория.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/soundlab.css">
+</head>
+<body>
+
+<a class="skip" href="#main">Перейти к содержанию</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-star" viewBox="0 0 100 100"><polygon points="50,8 61,38 93,38 67,57 77,89 50,70 23,89 33,57 7,38 39,38" fill="currentColor" stroke="currentColor" stroke-width="10" stroke-linejoin="round"/></symbol>
+    <symbol id="i-cloud" viewBox="0 0 300 140"><g fill="#fff"><circle cx="70" cy="85" r="55"/><circle cx="140" cy="62" r="62"/><circle cx="215" cy="80" r="52"/><circle cx="262" cy="98" r="38"/><rect x="70" y="80" width="192" height="60"/></g></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><rect x="6" y="5" width="4" height="14" rx="1.5" fill="currentColor"/><rect x="14" y="5" width="4" height="14" rx="1.5" fill="currentColor"/></symbol>
+    <symbol id="i-out" viewBox="0 0 24 24"><path d="M9 5h10v10M19 5 6 18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </defs>
+</svg>
+
+
+<header class="nav" data-nav>
+  <a class="nav__logo" href="index.html" aria-label="ЛАБА — на главную"><span class="wordmark" aria-hidden="true"></span></a>
+  <nav class="nav__links" aria-label="Разделы">
+    <a href="#who">Кому</a>
+    <a href="works.html">Работы</a>
+    <a href="lab.html">Лаборатория</a>
+    <a href="#how">Этапы работы</a>
+    <a href="#faq">Вопросы</a>
+  </nav>
+  <a class="btn btn--hot btn--sm" href="brief.html" data-stars>Обсудить проект</a>
+</header>
+<p class="demo-notice">Учебный прототип. Все примеры вымышлены.</p>
+
+<main id="main">
+
+  
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="sky" aria-hidden="true">
+      <svg class="cloud c1"><use href="#i-cloud"/></svg>
+      <svg class="cloud c2"><use href="#i-cloud"/></svg>
+      <svg class="cloud c3"><use href="#i-cloud"/></svg>
+      <svg class="cloud c4"><use href="#i-cloud"/></svg>
+    </div>
+
+    <div class="hero__copy">
+      <div class="mark" aria-hidden="true">
+        <span class="wordmark wordmark--hot"></span>
+        <span class="eq eq--live"><i></i><i></i><i></i><i></i><i></i></span>
+      </div>
+      <h1 id="hero-title" class="hero__title">Пишем песни под&nbsp;ключ — для&nbsp;мультфильмов, брендов и&nbsp;артистов</h1>
+      <p class="hero__lead">Идея, текст, продакшн, запись, сведение и&nbsp;мастеринг. Посмотрите примеры и&nbsp;попробуйте собрать бриф или включить звук в&nbsp;лаборатории.</p>
+      <div class="hero__actions">
+        <a class="btn btn--hot" href="brief.html" data-stars>Обсудить проект <svg class="ic"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn--paper" href="#works">Смотреть работы</a>
+      </div>
+    </div>
+
+    <div class="hero__art" aria-hidden="true">
+      <svg class="record" viewBox="0 0 600 560" data-record>
+        <g class="record__disc">
+          <circle cx="300" cy="380" r="250" fill="#000"/>
+          <circle cx="300" cy="380" r="222" fill="none" stroke="#2A2A2A" stroke-width="4"/>
+          <circle cx="300" cy="380" r="190" fill="none" stroke="#2A2A2A" stroke-width="4"/>
+          <circle cx="300" cy="380" r="158" fill="none" stroke="#2A2A2A" stroke-width="4"/>
+          <path d="M300 160 A220 220 0 0 1 490 270" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".55"/>
+          <circle cx="300" cy="380" r="96" fill="#FF16B0"/>
+          <g transform="translate(300 380) scale(.95) translate(-50 -50)"><use href="#i-star" width="100" height="100" color="#F3FF7E"/></g>
+          <circle cx="300" cy="380" r="11" fill="#9CECFB"/>
+        </g>
+        <g class="record__arm">
+          <rect x="520" y="70" width="22" height="250" rx="11" fill="#F3FF7E" stroke="#000" stroke-width="5"/>
+          <rect x="496" y="300" width="58" height="40" rx="12" fill="#FF86D9" stroke="#000" stroke-width="5"/>
+          <circle cx="531" cy="78" r="34" fill="#fff" stroke="#000" stroke-width="5"/>
+          <circle cx="531" cy="78" r="10" fill="#000"/>
+        </g>
+        <g class="record__clouds">
+          <use href="#i-cloud" x="-40" y="420" width="380" height="177"/>
+          <use href="#i-cloud" x="250" y="440" width="400" height="187"/>
+        </g>
+      </svg>
+    </div>
+  </section>
+
+  
+  <section class="ticker" aria-label="Примеры в каталоге">
+    <h2 class="ticker__label">Примеры в каталоге</h2>
+    <div class="ticker__track">
+      <ul class="ticker__list" data-demo-ticker></ul>
+    </div>
+  </section>
+
+  
+  <section class="who" id="who" aria-labelledby="who-title">
+    <h2 id="who-title" class="section-title">Кому мы пишем</h2>
+    <div class="doors">
+      <article class="door door--kids">
+        <h3>Детям и&nbsp;семьям</h3>
+        <p>Песни для мультсериалов, детских брендов и&nbsp;семейной аудитории. Примеры: заставка и&nbsp;песня для титров.</p>
+        <p class="door__proof">Мультсериал А, Мультсериал Б</p>
+        <a class="btn btn--ink" href="brief.html?kind=kids" data-kind="kids">Нужна детская песня <svg class="ic"><use href="#i-arrow"/></svg></a>
+        <div class="door__scene" aria-hidden="true"><svg class="scene-art scene-new" viewBox="0 0 380 240" aria-hidden="true">
+<path d="M15 212 Q190 185 365 212" fill="none" stroke="#000" stroke-width="5" stroke-linecap="round"/>
+<g class="toy-keys"><rect class="toy-key" x="24" y="92" width="42" height="110" rx="21" fill="#FF16B0" stroke="#000" stroke-width="5" style="--n:0"/><rect class="toy-key" x="79" y="104" width="42" height="98" rx="21" fill="#F3FF7E" stroke="#000" stroke-width="5" style="--n:1"/><rect class="toy-key" x="134" y="116" width="42" height="86" rx="21" fill="#9CECFB" stroke="#000" stroke-width="5" style="--n:2"/><rect class="toy-key" x="189" y="128" width="42" height="74" rx="21" fill="#fff" stroke="#000" stroke-width="5" style="--n:3"/><rect class="toy-key" x="244" y="140" width="42" height="62" rx="21" fill="#FF86D9" stroke="#000" stroke-width="5" style="--n:4"/><rect class="toy-key" x="299" y="152" width="42" height="50" rx="21" fill="#FFF51F" stroke="#000" stroke-width="5" style="--n:5"/></g>
+<g class="toy-mallet"><path d="M155 24L236 79" stroke="#000" stroke-width="10" stroke-linecap="round"/><circle cx="151" cy="21" r="18" fill="#FF16B0" stroke="#000" stroke-width="5"/></g>
+<g class="scene-note note-one"><path d="M55 52V23L76 18V43" fill="none" stroke="#000" stroke-width="5"/><ellipse cx="49" cy="53" rx="9" ry="6" fill="#000"/><ellipse cx="70" cy="45" rx="9" ry="6" fill="#000"/></g>
+<g class="scene-note note-two"><use href="#i-star" x="286" y="29" width="35" height="35" color="#FF16B0"/></g></svg>
+        </div>
+      </article>
+
+      <article class="door door--brand">
+        <h3>Брендам</h3>
+        <p>Аудиобрендинг, джинглы и&nbsp;музыкальные темы для рекламы и&nbsp;событий. Примеры: музыкальный знак и&nbsp;тема для события.</p>
+        <p class="door__proof">Бренд 01, Бренд 02, Бренд 03</p>
+        <a class="btn btn--ink" href="brief.html?kind=brand" data-kind="brand">Нужна музыка для бренда <svg class="ic"><use href="#i-arrow"/></svg></a>
+        <div class="door__scene" aria-hidden="true"><svg class="scene-art scene-new" viewBox="0 0 380 240" aria-hidden="true">
+<g class="broadcast-rings" fill="none" stroke="#000" stroke-width="5"><ellipse cx="188" cy="121" rx="119" ry="70"/><ellipse cx="188" cy="121" rx="164" ry="99"/></g>
+<g class="brand-box"><rect x="123" y="28" width="130" height="190" rx="28" fill="#F3FF7E" stroke="#000" stroke-width="5"/><rect x="146" y="49" width="84" height="26" rx="13" fill="#9CECFB" stroke="#000" stroke-width="4"/><g class="brand-cone"><circle cx="188" cy="142" r="49" fill="#FF16B0" stroke="#000" stroke-width="5"/><circle cx="188" cy="142" r="27" fill="#FF86D9" stroke="#000" stroke-width="4"/><circle cx="188" cy="142" r="10" fill="#000"/></g></g>
+<circle class="signal-dot" cx="38" cy="91" r="12" fill="#9CECFB" stroke="#000" stroke-width="4"/><circle class="signal-dot signal-dot--two" cx="330" cy="163" r="10" fill="#FF16B0" stroke="#000" stroke-width="4"/></svg>
+        </div>
+      </article>
+
+      <article class="door door--artist">
+        <h3>Артистам</h3>
+        <p>Полный цикл трека: от&nbsp;припева в&nbsp;заметках до&nbsp;релиза на&nbsp;площадках. В примерах можно посмотреть, где нужны текст, аранжировка и&nbsp;сведение.</p>
+        <p class="door__proof">Артист 01, Артист 02, Артист 03, Артист 04</p>
+        <a class="btn btn--hot" href="brief.html?kind=artist" data-kind="artist">Хочу свой трек <svg class="ic"><use href="#i-arrow"/></svg></a>
+        <div class="door__scene" aria-hidden="true"><svg class="scene-art scene-new" viewBox="0 0 380 240" aria-hidden="true">
+<ellipse cx="179" cy="214" rx="116" ry="14" fill="none" stroke="#FF86D9" stroke-width="4"/>
+<g class="artist-mic"><path d="M175 163V210M138 210H212" stroke="#fff" stroke-width="7" stroke-linecap="round"/><path d="M122 109V123A53 53 0 0 0 228 123V109" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/><rect x="138" y="25" width="74" height="126" rx="37" fill="#FF86D9" stroke="#fff" stroke-width="5"/><path d="M158 51H192M158 68H192M158 85H192" stroke="#000" stroke-width="6" stroke-linecap="round"/><path d="M141 107H209" stroke="#fff" stroke-width="6"/></g>
+<g class="artist-star"><use href="#i-star" x="272" y="47" width="53" height="53" color="#F3FF7E"/></g><g class="artist-star small-star"><use href="#i-star" x="56" y="89" width="31" height="31" color="#9CECFB"/></g>
+<path class="mic-wave" d="M257 123Q275 141 257 159M277 112Q305 141 277 170" fill="none" stroke="#FF86D9" stroke-width="5" stroke-linecap="round"/>
+</svg>
+        </div>
+      </article>
+    </div>
+  </section>
+
+
+  
+  <section class="works" id="works" aria-labelledby="works-title">
+    <div class="works__head">
+      <h2 id="works-title" class="section-title">Работы</h2>
+      <p class="works__note">В каждой карточке есть вымышленная задача и&nbsp;пример состава работ.</p>
+    </div>
+    <ul class="grid" data-works="featured"></ul>
+    <a class="btn btn--paper works__all" href="works.html">Все работы <svg class="ic"><use href="#i-arrow"/></svg></a>
+  </section>
+
+  
+  <section class="how" id="how" aria-labelledby="how-title">
+    <h2 id="how-title" class="section-title">Этапы работы над треком</h2>
+    <ol class="steps">
+      <li class="step"><span class="step__dot" aria-hidden="true">1</span><h3>Заявка</h3><p>Вы коротко пишете, что нужно, и оставляете контакт.</p></li>
+      <li class="step"><span class="step__dot" aria-hidden="true">2</span><h3>Бриф и&nbsp;идея</h3><p>Обсуждаем задачу, настроение и&nbsp;примеры. Уточняем, какой результат нужен.</p></li>
+      <li class="step"><span class="step__dot" aria-hidden="true">3</span><h3>Продакшн и&nbsp;запись</h3><p>Пишем мелодию и&nbsp;текст, делаем аранжировку, записываем голос.</p></li>
+      <li class="step"><span class="step__dot" aria-hidden="true">4</span><h3>Сведение и&nbsp;сдача</h3><p>Сводим, мастерим и&nbsp;отдаём готовый трек в&nbsp;нужных форматах.</p></li>
+    </ol>
+    <dl class="facts">
+      <div><dt>Задача</dt><dd>назначение и&nbsp;настроение</dd></div>
+      <div><dt>Материалы</dt><dd>примеры и&nbsp;исходники</dd></div>
+      <div><dt>Результат</dt><dd>форматы трека</dd></div>
+    </dl>
+    <div class="eq-field" aria-hidden="true" data-eq="how"></div>
+  </section>
+
+  
+  <section class="team" aria-labelledby="team-title">
+    <h2 id="team-title" class="section-title">Роли в работе над треком</h2>
+    <ul class="people" data-team></ul>
+  </section>
+
+  
+  <section class="faq" id="faq" aria-labelledby="faq-title">
+    <h2 id="faq-title" class="section-title">Частые вопросы</h2>
+    <div class="faq__list">
+      <details>
+        <summary>Сколько это стоит?<svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+        <p>В учебном брифе расчёта стоимости нет.</p>
+      </details>
+      <details>
+        <summary>Сколько времени занимает?<svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+        <p>В учебном брифе срок можно указать как пожелание. Календарь работ здесь не рассчитывается.</p>
+      </details>
+      <details>
+        <summary>Что я получу в&nbsp;итоге?<svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+        <p>В прототипе можно открыть пример и&nbsp;проверить бриф. На странице кейса есть синтезированный фрагмент для проверки плеера.</p>
+      </details>
+      <details>
+        <summary>Сколько правок входит?<svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+        <p>Пожелания к правкам можно записать в&nbsp;описании задачи.</p>
+      </details>
+      <details>
+        <summary>Я не разбираюсь в&nbsp;музыке. Это проблема?<svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+        <p>Нет. Достаточно рассказать, для чего песня и&nbsp;какое настроение нужно. Примеры, которые нравятся, тоже помогут. Этой информации достаточно, чтобы попробовать заполнить бриф.</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="soundlab" id="soundlab" aria-labelledby="soundlab-title" data-style="kids" data-mode="beat">
+    <div class="soundlab__heading"><h2 id="soundlab-title">А теперь<br>твоя очередь.</h2><div><p>Поиграй со звуком.<br>Здесь можно всё — даже выключить бас.</p><span class="soundlab__note">Интерактивное синтезированное демо</span><a class="lab-page__entry" href="lab.html">Открыть лабораторию <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+    <div class="lab-tabs" role="tablist" aria-label="Музыкальные интерактивы">
+<button class="lab-tab" type="button" role="tab" id="lab-tab-beat" aria-controls="lab-panel" aria-selected="true" data-mode="beat">Собери бит</button>
+<button class="lab-tab" type="button" role="tab" id="lab-tab-styles" aria-controls="lab-panel" aria-selected="false" tabindex="-1" data-mode="styles">Три характера</button>
+<button class="lab-tab" type="button" role="tab" id="lab-tab-tapes" aria-controls="lab-panel" aria-selected="false" tabindex="-1" data-mode="tapes">Поставь кассету</button>
+<button class="lab-tab" type="button" role="tab" id="lab-tab-story" aria-controls="lab-panel" aria-selected="false" tabindex="-1" data-mode="story">Из идеи в трек</button>
+</div>
+<div class="soundlab__desk" id="lab-panel" role="tabpanel" aria-labelledby="lab-tab-beat">
+      <div class="soundlab__visual">
+        <div class="soundlab__orbit" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-star"/></svg></div>
+        <div class="lab-radio" aria-hidden="true">
+          <div class="lab-radio__handle"></div>
+          <div class="lab-radio__body">
+            <div class="lab-radio__top"><span>ЛАБА FM</span><div class="lab-radio__meter"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span>VOL. 01</span></div>
+            <div class="lab-radio__front"><div class="lab-speaker"><i></i></div><div class="lab-tape"><span class="lab-tape__name">МУЛЬТИК</span><div class="lab-tape__reels"><i></i><i></i></div><small>ОДНА МЕЛОДИЯ / ТВОЙ МИКС</small></div><div class="lab-speaker"><i></i></div></div>
+            <div class="lab-radio__keys"><i></i><i></i><i></i><i></i></div>
+          </div>
+        </div>
+        <div class="lab-transport"><button class="lab-play" type="button" aria-pressed="false"><svg class="ic"><use href="#i-play"/></svg><span>Включить бит</span></button><span class="lab-tempo">104 BPM</span></div>
+        <div class="lab-progress" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <p class="lab-status" role="status">Нажми play. Дальше — как тебе нравится.</p>
+      </div>
+      <div class="soundlab__controls">
+        <div class="lab-mode-intro"><h3>Собери свой бит.</h3><p>Четыре слоя. Ты решаешь, что звучит.</p></div>
+        <div class="lab-label lab-style-label"><span>01</span> Выбери характер</div>
+        <div class="lab-styles" role="group" aria-label="Характер музыки">
+          <button type="button" class="lab-style" data-mix="kids" aria-pressed="true"><span class="mini-tape"><i></i><i></i></span><strong>Мультик</strong><small>Звонко и игриво</small></button>
+          <button type="button" class="lab-style" data-mix="brand" aria-pressed="false"><span class="mini-tape"><i></i><i></i></span><strong>Бренд</strong><small>Чисто и упруго</small></button>
+          <button type="button" class="lab-style" data-mix="hiphop" aria-pressed="false"><span class="mini-tape"><i></i><i></i></span><strong>Хип-хоп</strong><small>Низко и качает</small></button>
+        </div>
+        <div class="lab-label lab-layer-label"><span>02</span> Добавляй и убирай слои</div>
+        <div class="lab-pads" role="group" aria-label="Слои музыки">
+          <button type="button" class="lab-pad" data-layer="drums" aria-pressed="true"><span class="pad-art pad-art--drums"><i></i><i></i></span><strong>Ударные</strong><span class="pad-state">В миксе</span></button>
+          <button type="button" class="lab-pad" data-layer="bass" aria-pressed="true"><span class="pad-art pad-art--bass"><i></i><i></i><i></i></span><strong>Бас</strong><span class="pad-state">В миксе</span></button>
+          <button type="button" class="lab-pad" data-layer="melody" aria-pressed="true"><span class="pad-art pad-art--melody"><i></i><i></i><i></i><i></i></span><strong>Мелодия</strong><span class="pad-state">В миксе</span></button>
+          <button type="button" class="lab-pad" data-layer="voice" aria-pressed="false"><span class="pad-art pad-art--voice"><svg viewBox="0 0 24 24"><use href="#i-star"/></svg></span><strong>Голос</strong><span class="pad-state">Добавить</span></button>
+        </div>
+        <div class="lab-cassettes" role="group" aria-label="Кассеты с демо" hidden><button class="lab-cassette" type="button" data-cassette="kids" aria-pressed="false"><span class="cassette-label"><strong>Солнечный день</strong><small>ЛАБА / ДЕМО</small></span><span class="cassette-reels" aria-hidden="true"><i></i><i></i></span><span class="cassette-caption">Лёгкий звонкий поп</span></button><button class="lab-cassette" type="button" data-cassette="brand" aria-pressed="false"><span class="cassette-label"><strong>На своей волне</strong><small>ЛАБА / ДЕМО</small></span><span class="cassette-reels" aria-hidden="true"><i></i><i></i></span><span class="cassette-caption">Электронный грув</span></button><button class="lab-cassette" type="button" data-cassette="hiphop" aria-pressed="false"><span class="cassette-label"><strong>После полуночи</strong><small>ЛАБА / ДЕМО</small></span><span class="cassette-reels" aria-hidden="true"><i></i><i></i></span><span class="cassette-caption">Медленный хип-хоп</span></button></div><button class="lab-eject" type="button" hidden>Достать кассету ↑</button>
+<div class="lab-story" role="group" aria-label="Этапы создания трека" hidden>
+<button type="button" data-stage="idea" aria-pressed="true"><span>01</span><strong>Идея</strong><small>Только мелодия</small></button>
+<button type="button" data-stage="groove" aria-pressed="false"><span>02</span><strong>Основа</strong><small>Добавляем ритм</small></button>
+<button type="button" data-stage="full" aria-pressed="false"><span>03</span><strong>Трек</strong><small>Собираем всё</small></button>
+</div><p class="lab-hint">Все слои дружат между собой.<br>Здесь невозможно нажать не туда.</p>
+      </div>
+    </div>
+    <div class="soundlab__bottom"><p>Попробуй описать свою идею в брифе.</p><a class="btn btn--ink" href="brief.html">Хочу свой звук <svg class="ic"><use href="#i-arrow"/></svg></a></div>
+  </section>
+
+
+  
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="contact__intro">
+      <h2 id="contact-title" class="section-title">Расскажите, что&nbsp;нужно</h2>
+      <p>Опишите, для чего нужна музыка. Для проверки формы хватит пары предложений.</p>
+      <p class="contact__privacy">Для проверки используйте вымышленный контакт.</p>
+    </div>
+
+    <form class="form" id="contact-form" novalidate data-form>
+      <fieldset class="field field--chips">
+        <legend>Какой у&nbsp;вас проект?</legend>
+        <div class="chips">
+          <label class="chip"><input type="radio" name="kind" value="kids"><span>Детский</span></label>
+          <label class="chip"><input type="radio" name="kind" value="brand"><span>Бренд</span></label>
+          <label class="chip"><input type="radio" name="kind" value="artist"><span>Артист</span></label>
+          <label class="chip"><input type="radio" name="kind" value="other"><span>Другое</span></label>
+        </div>
+      </fieldset>
+
+      <div class="field">
+        <label for="f-name">Как вас зовут</label>
+        <input id="f-name" name="name" type="text" autocomplete="name" required maxlength="80" aria-describedby="f-name-err">
+        <p class="field__err" id="f-name-err" aria-live="polite"></p>
+      </div>
+
+      <div class="field">
+        <label for="f-contact">Телефон или&nbsp;Telegram</label>
+        <input id="f-contact" name="contact" type="text" autocomplete="tel" required maxlength="80" placeholder="+7 900 000-00-00 или @username" aria-describedby="f-contact-hint f-contact-err">
+        <p class="field__hint" id="f-contact-hint">Куда вам удобно ответить</p>
+        <p class="field__err" id="f-contact-err" aria-live="polite"></p>
+      </div>
+
+      <div class="field">
+        <label for="f-message">Что нужно сделать <span class="opt">по&nbsp;желанию</span></label>
+        <textarea id="f-message" name="message" rows="4" maxlength="2000" placeholder="Например: песня для заставки мультсериала, 30 секунд, весёлая, к&nbsp;марту"></textarea>
+      </div>
+
+      <fieldset class="field field--chips">
+        <legend>Когда нужен результат? <span class="opt">по&nbsp;желанию</span></legend>
+        <div class="chips">
+          <label class="chip"><input type="radio" name="deadline" value="calm"><span>Не горит</span></label>
+          <label class="chip"><input type="radio" name="deadline" value="month"><span>В течение месяца</span></label>
+          <label class="chip"><input type="radio" name="deadline" value="rush"><span>Срочно</span></label>
+        </div>
+      </fieldset>
+
+      <div class="hp" aria-hidden="true">
+        <label for="f-company">Компания</label>
+        <input id="f-company" name="company" type="text" tabindex="-1" autocomplete="off">
+      </div>
+
+      <div class="form__foot">
+        <button class="btn btn--ink btn--lg" type="submit" data-submit disabled>Проверить заявку <svg class="ic"><use href="#i-arrow"/></svg></button>
+        <p class="field__hint">Демонстрация. Данные не отправляются.</p>
+        <p class="form__status" role="status" aria-live="polite" data-status></p>
+      </div>
+    </form>
+
+    <div class="done" hidden tabindex="-1" data-done>
+      <svg class="done__star" aria-hidden="true"><use href="#i-star"/></svg>
+      <h3>Демо завершено</h3>
+      <p>Данные не отправлены.</p>
+      <button class="btn btn--paper" type="button" data-again>Начать заново</button>
+    </div>
+    
+    <div class="boombox" aria-hidden="true" data-boombox>
+      <div class="boombox__fx" data-boombox-fx></div>
+      <svg viewBox="0 0 600 300">
+        <defs><clipPath id="bb-slot"><rect x="-200" y="-500" width="1000" height="708"/></clipPath></defs>
+        <path d="M196 78V50a26 26 0 0 1 26-26h156a26 26 0 0 1 26 26v28" fill="none" stroke="#000" stroke-width="16" stroke-linecap="round"/>
+        <rect x="8" y="70" width="584" height="226" rx="48" fill="#F3FF7E" stroke="#000" stroke-width="7"/>
+        <g class="boombox__spk">
+          <circle cx="126" cy="181" r="70" fill="#000"/>
+          <circle cx="126" cy="181" r="44" fill="#FF86D9"/>
+          <circle cx="126" cy="181" r="15" fill="#000"/>
+        </g>
+        <g class="boombox__spk boombox__spk--r">
+          <circle cx="474" cy="181" r="70" fill="#000"/>
+          <circle cx="474" cy="181" r="44" fill="#FF86D9"/>
+          <circle cx="474" cy="181" r="15" fill="#000"/>
+        </g>
+        <rect x="224" y="106" width="152" height="102" rx="16" fill="#161616" stroke="#000" stroke-width="7"/>
+        <g clip-path="url(#bb-slot)">
+          <g class="boombox__tape">
+            <rect x="230" y="112" width="140" height="90" rx="11" fill="#fff" stroke="#000" stroke-width="6"/>
+            <rect x="239" y="119" width="122" height="42" rx="8" fill="#FF16B0" stroke="#000" stroke-width="4"/>
+            <text class="boombox__name" x="300" y="140" text-anchor="middle" dominant-baseline="central" fill="#000" font-family="Nunito, sans-serif" font-weight="900" font-size="19" data-boombox-name></text>
+            <rect x="258" y="169" width="84" height="25" rx="12.5" fill="#000"/>
+            <circle class="boombox__reel" cx="278" cy="181.5" r="7" fill="none" stroke="#fff" stroke-width="5" stroke-dasharray="4.5 3"/>
+            <circle class="boombox__reel" cx="322" cy="181.5" r="7" fill="none" stroke="#fff" stroke-width="5" stroke-dasharray="4.5 3"/>
+          </g>
+        </g>
+        <g class="boombox__door">
+          <rect x="224" y="106" width="152" height="102" rx="16" fill="#9CECFB" stroke="#000" stroke-width="7"/>
+          <rect x="248" y="142" width="104" height="30" rx="15" fill="#000"/>
+        </g>
+        <rect class="boombox__key" x="258" y="232" width="84" height="30" rx="15" fill="#FF16B0" stroke="#000" stroke-width="6"/>
+      </svg>
+    </div>
+    <div class="confetti" aria-hidden="true" data-confetti></div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="eq-strip" aria-hidden="true" data-eq="strip"></div>
+  <div class="foot__row">
+    <a class="foot__logo" href="index.html" aria-label="ЛАБА — на главную"><span class="wordmark wordmark--paper" aria-hidden="true"></span></a>
+    <nav class="foot__links" aria-label="Подвал">
+      <a href="works.html">Все работы</a>
+      <a href="#how">Этапы работы</a>
+      <a href="brief.html">Обсудить проект</a>
+    </nav>
+    <p class="foot__copy">ЛАБА · учебный прототип</p>
+  </div>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/soundlab.js"></script>
+</body>
+</html>

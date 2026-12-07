@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Проектный каркас сайта музыкальной студии. Карта, интерфейс, прототип и техническая записка.">
+  <meta name="theme-color" content="#9CECFB">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; font-src 'self'; object-src 'none'; script-src 'none'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+  <title>ЛАБА. Проектный каркас</title>
+  <link rel="icon" href="prototype/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="pages.css">
+</head>
+<body>
+  <a class="skip" href="#main">Перейти к содержанию</a>
+  <header class="top">
+    <div class="wrap top__inner">
+      <a href="./" class="brand"><img src="prototype/assets/wordmark-demo.svg" alt="ЛАБА" width="100" height="32"></a>
+      <nav aria-label="Материалы">
+        <a href="#map">Карта</a>
+        <a href="#system">Интерфейс</a>
+        <a href="#practice">План</a>
+      </nav>
+      <a class="top__pdf" href="project.pdf">Каркас в PDF</a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="intro" aria-labelledby="title">
+      <div class="wrap intro__inner">
+        <div>
+          <p class="descriptor">Дизайн-проектирование · КТ3</p>
+          <h1 id="title">Проектный<br>каркас ЛАБЫ</h1>
+          <p class="lead">Как найти пример музыки под свою задачу, послушать демо и перейти к брифу.</p>
+          <div class="actions">
+            <a class="button button--primary" href="prototype/index.html">Открыть прототип</a>
+            <a class="button" href="project.pdf">Читать PDF</a>
+          </div>
+          <p class="scene-note">Все кейсы вымышлены. Форма проверяет ввод и ничего не отправляет.</p>
+        </div>
+        <aside class="guide" aria-labelledby="guide-title">
+          <h2 id="guide-title">Маршрут просмотра</h2>
+          <ol class="guide__list">
+            <li><a href="#map">Карта</a><span>Как связаны пять страниц</span></li>
+            <li><a href="prototype/works.html">Каталог</a><span>Выбор категории и работы</span></li>
+            <li><a href="prototype/work.html?id=demo-series-a">Кейс</a><span>Задача, демо и бриф</span></li>
+          </ol>
+          <a class="branch" href="prototype/lab.html">Отдельная ветка: лаборатория</a>
+        </aside>
+      </div>
+    </section>
+    <section class="wrap section" id="map" aria-labelledby="map-title">
+      <div class="section__head">
+        <h2 id="map-title">Пять страниц</h2>
+        <p>Категории «Детям и семьям», «Брендам» и «Артистам» помогают искать по задаче. В кейсе описан состав работ, а форма открывается с выбранным примером.</p>
+      </div>
+      <ol class="map">
+        <li><a href="prototype/index.html"><strong>Главная</strong><span>Услуги, работы, вход в бриф.</span></a></li>
+        <li><a href="prototype/works.html"><strong>Работы</strong><span>Карточки и фильтр по категории.</span></a></li>
+        <li><a href="prototype/work.html?id=demo-series-a"><strong>Кейс</strong><span>Задача, демо и возврат к работам.</span></a></li>
+        <li><a href="prototype/brief.html?work=demo-series-a"><strong>Бриф</strong><span>Проверка полей, сбой и повтор.</span></a></li>
+      </ol>
+      <a href="prototype/lab.html" class="map__lab"><strong>Музыкальная лаборатория</strong><span>Собрать бит, поменять режим и вернуться к работам.</span></a>
+    </section>
+    <section class="wrap section" id="system" aria-labelledby="system-title">
+      <div class="section__head">
+        <h2 id="system-title">Интерфейс</h2>
+        <p>Nunito задаёт крупный ритм заголовков, Golos Text используется в тексте и форме. Чёрный контур отделяет интерактивные элементы от фона.</p>
+      </div>
+      <div class="spec">
+        <ul class="swatches" aria-label="Основная палитра">
+          <li class="sky">Фон <code>#9CECFB</code></li>
+          <li class="lemon">Акцент <code>#F3FF7E</code></li>
+          <li class="pink">Форма <code>#FF86D9</code></li>
+          <li class="ink">Текст <code>#000000</code></li>
+        </ul>
+        <dl class="components">
+          <div><dt>Кнопки</dt><dd>Старт и пауза видны по подписи.</dd></div>
+          <div><dt>Каталог</dt><dd>В фильтре выделена выбранная категория.</dd></div>
+          <div><dt>Поля</dt><dd>Ошибки рядом с полями. При сбое ввод сохраняется.</dd></div>
+        </dl>
+      </div>
+    </section>
+    <section class="wrap section" id="practice" aria-labelledby="plan-title">
+      <div class="section__head">
+        <h2 id="plan-title">План практики</h2>
+        <p>Порядок работ после проверки проектного каркаса.</p>
+      </div>
+      <ol class="steps">
+        <li><strong>Навигация</strong><span>Повторить основной маршрут на телефоне и с клавиатуры.</span></li>
+        <li><strong>Контент</strong><span>Согласовать разрешённые записи и роли для клиентской версии.</span></li>
+        <li><strong>Приём заявок</strong><span>Согласовать канал доставки и отдельно проверить его перед запуском.</span></li>
+      </ol>
+      <p class="section__link"><a href="project.pdf#page=5">Техническая записка: GitHub Pages и перенос на Tilda</a></p>
+    </section>
+  </main>
+  <footer class="foot">
+    <div class="wrap foot__inner"><span>ЛАБА. Проектный каркас</span><a href="#title">К началу</a></div>
+  </footer>
+</body>
+</html>

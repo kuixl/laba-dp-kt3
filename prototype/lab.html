@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'none'">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Музыкальная лаборатория | ЛАБА</title>
+  <meta name="description" content="Собери бит, переключай слои и слушай синтезированные демо ЛАБЫ.">
+  <meta name="theme-color" content="#9CECFB">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/soundlab.css">
+</head>
+<body>
+<a class="skip" href="#main">Перейти к содержанию</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-star" viewBox="0 0 100 100"><polygon points="50,8 61,38 93,38 67,57 77,89 50,70 23,89 33,57 7,38 39,38" fill="currentColor" stroke="currentColor" stroke-width="10" stroke-linejoin="round"/></symbol>
+    <symbol id="i-cloud" viewBox="0 0 300 140"><g fill="#fff"><circle cx="70" cy="85" r="55"/><circle cx="140" cy="62" r="62"/><circle cx="215" cy="80" r="52"/><circle cx="262" cy="98" r="38"/><rect x="70" y="80" width="192" height="60"/></g></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><rect x="6" y="5" width="4" height="14" rx="1.5" fill="currentColor"/><rect x="14" y="5" width="4" height="14" rx="1.5" fill="currentColor"/></symbol>
+    <symbol id="i-out" viewBox="0 0 24 24"><path d="M9 5h10v10M19 5 6 18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </defs>
+</svg>
+
+<header class="nav" data-nav>
+  <a class="nav__logo" href="index.html" aria-label="ЛАБА — на главную"><span class="wordmark" aria-hidden="true"></span></a>
+  <nav class="nav__links" aria-label="Разделы">
+    <a href="index.html#who">Кому</a>
+    <a href="works.html">Работы</a>
+    <a href="lab.html" aria-current="page">Лаборатория</a>
+    <a href="index.html#how">Этапы работы</a>
+    <a href="index.html#faq">Вопросы</a>
+  </nav>
+  <a class="btn btn--hot btn--sm" href="brief.html" data-stars>Обсудить проект</a>
+</header>
+<p class="demo-notice">Учебный прототип. Все примеры вымышлены.</p>
+
+<main id="main" class="lab-page">
+  <section class="soundlab" id="soundlab" aria-labelledby="soundlab-title" data-style="kids" data-mode="beat">
+    <div class="soundlab__heading">
+      <h1 id="soundlab-title">Музыкальная<br>лаборатория</h1>
+      <div><p>Собери бит, меняй слои и сравнивай звучание.</p><span class="soundlab__note">Синтезированные звуковые примеры.</span></div>
+    </div>
+    <div class="lab-tabs" role="tablist" aria-label="Музыкальные интерактивы">
+<button class="lab-tab" type="button" role="tab" id="lab-tab-beat" aria-controls="lab-panel" aria-selected="true" data-mode="beat">Собери бит</button>
+<button class="lab-tab" type="button" role="tab" id="lab-tab-styles" aria-controls="lab-panel" aria-selected="false" tabindex="-1" data-mode="styles">Три характера</button>
+<button class="lab-tab" type="button" role="tab" id="lab-tab-tapes" aria-controls="lab-panel" aria-selected="false" tabindex="-1" data-mode="tapes">Поставь кассету</button>
+<button class="lab-tab" type="button" role="tab" id="lab-tab-story" aria-controls="lab-panel" aria-selected="false" tabindex="-1" data-mode="story">Из идеи в трек</button>
+</div>
+<div class="soundlab__desk" id="lab-panel" role="tabpanel" aria-labelledby="lab-tab-beat">
+      <div class="soundlab__visual">
+        <div class="soundlab__orbit" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-star"/></svg></div>
+        <div class="lab-radio" aria-hidden="true">
+          <div class="lab-radio__handle"></div>
+          <div class="lab-radio__body">
+            <div class="lab-radio__top"><span>ЛАБА FM</span><div class="lab-radio__meter"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span>VOL. 01</span></div>
+            <div class="lab-radio__front"><div class="lab-speaker"><i></i></div><div class="lab-tape"><span class="lab-tape__name">МУЛЬТИК</span><div class="lab-tape__reels"><i></i><i></i></div><small>ОДНА МЕЛОДИЯ / ТВОЙ МИКС</small></div><div class="lab-speaker"><i></i></div></div>
+            <div class="lab-radio__keys"><i></i><i></i><i></i><i></i></div>
+          </div>
+        </div>
+        <div class="lab-transport"><button class="lab-play" type="button" aria-pressed="false"><svg class="ic"><use href="#i-play"/></svg><span>Включить бит</span></button><span class="lab-tempo">104 BPM</span></div>
+        <div class="lab-progress" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <p class="lab-status" role="status">Нажми play. Дальше — как тебе нравится.</p>
+      </div>
+      <div class="soundlab__controls">
+        <div class="lab-mode-intro"><h3>Собери свой бит.</h3><p>Четыре слоя. Ты решаешь, что звучит.</p></div>
+        <div class="lab-label lab-style-label"><span>01</span> Выбери характер</div>
+        <div class="lab-styles" role="group" aria-label="Характер музыки">
+          <button type="button" class="lab-style" data-mix="kids" aria-pressed="true"><span class="mini-tape"><i></i><i></i></span><strong>Мультик</strong><small>Звонко и игриво</small></button>
+          <button type="button" class="lab-style" data-mix="brand" aria-pressed="false"><span class="mini-tape"><i></i><i></i></span><strong>Бренд</strong><small>Чисто и упруго</small></button>
+          <button type="button" class="lab-style" data-mix="hiphop" aria-pressed="false"><span class="mini-tape"><i></i><i></i></span><strong>Хип-хоп</strong><small>Низко и качает</small></button>
+        </div>
+        <div class="lab-label lab-layer-label"><span>02</span> Добавляй и убирай слои</div>
+        <div class="lab-pads" role="group" aria-label="Слои музыки">
+          <button type="button" class="lab-pad" data-layer="drums" aria-pressed="true"><span class="pad-art pad-art--drums"><i></i><i></i></span><strong>Ударные</strong><span class="pad-state">В миксе</span></button>
+          <button type="button" class="lab-pad" data-layer="bass" aria-pressed="true"><span class="pad-art pad-art--bass"><i></i><i></i><i></i></span><strong>Бас</strong><span class="pad-state">В миксе</span></button>
+          <button type="button" class="lab-pad" data-layer="melody" aria-pressed="true"><span class="pad-art pad-art--melody"><i></i><i></i><i></i><i></i></span><strong>Мелодия</strong><span class="pad-state">В миксе</span></button>
+          <button type="button" class="lab-pad" data-layer="voice" aria-pressed="false"><span class="pad-art pad-art--voice"><svg viewBox="0 0 24 24"><use href="#i-star"/></svg></span><strong>Голос</strong><span class="pad-state">Добавить</span></button>
+        </div>
+        <div class="lab-cassettes" role="group" aria-label="Кассеты с демо" hidden><button class="lab-cassette" type="button" data-cassette="kids" aria-pressed="false"><span class="cassette-label"><strong>Солнечный день</strong><small>ЛАБА / ДЕМО</small></span><span class="cassette-reels" aria-hidden="true"><i></i><i></i></span><span class="cassette-caption">Лёгкий звонкий поп</span></button><button class="lab-cassette" type="button" data-cassette="brand" aria-pressed="false"><span class="cassette-label"><strong>На своей волне</strong><small>ЛАБА / ДЕМО</small></span><span class="cassette-reels" aria-hidden="true"><i></i><i></i></span><span class="cassette-caption">Электронный грув</span></button><button class="lab-cassette" type="button" data-cassette="hiphop" aria-pressed="false"><span class="cassette-label"><strong>После полуночи</strong><small>ЛАБА / ДЕМО</small></span><span class="cassette-reels" aria-hidden="true"><i></i><i></i></span><span class="cassette-caption">Медленный хип-хоп</span></button></div><button class="lab-eject" type="button" hidden>Достать кассету ↑</button>
+<div class="lab-story" role="group" aria-label="Этапы создания трека" hidden>
+<button type="button" data-stage="idea" aria-pressed="true"><span>01</span><strong>Идея</strong><small>Только мелодия</small></button>
+<button type="button" data-stage="groove" aria-pressed="false"><span>02</span><strong>Основа</strong><small>Добавляем ритм</small></button>
+<button type="button" data-stage="full" aria-pressed="false"><span>03</span><strong>Трек</strong><small>Собираем всё</small></button>
+</div><p class="lab-hint">Все слои дружат между собой.<br>Здесь невозможно нажать не туда.</p>
+      </div>
+    </div>
+    <div class="soundlab__bottom"><a class="lab-page__return" href="works.html">К работам</a><a class="btn btn--ink" href="brief.html">Хочу свой звук <svg class="ic"><use href="#i-arrow"/></svg></a></div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="eq-strip" aria-hidden="true" data-eq="strip"></div>
+  <div class="foot__row">
+    <a class="foot__logo" href="index.html" aria-label="ЛАБА — на главную"><span class="wordmark wordmark--paper" aria-hidden="true"></span></a>
+    <nav class="foot__links" aria-label="Подвал">
+      <a href="works.html">Все работы</a>
+      <a href="index.html#how">Этапы работы</a>
+      <a href="brief.html">Обсудить проект</a>
+    </nav>
+    <p class="foot__copy">ЛАБА · учебный прототип</p>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+<script src="js/soundlab.js"></script>
+</body>
+</html>

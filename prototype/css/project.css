@@ -1,0 +1,73 @@
+
+/* The two project pages use LABA's existing type, colors and controls. */
+.project-main { min-height: 65vh; }
+.project-main [hidden] { display: none !important; }
+.project-main section, .project-main :is(button,input,textarea,select,a) { scroll-margin-block: 92px 20px; }
+.work-head { background: var(--sky); padding: 18px var(--gutter) clamp(30px,5vw,68px); }
+.project-return { display: inline-flex; align-items: center; min-height: 44px; font-size: 15px; font-weight: 600; text-underline-offset: 4px; }
+.work-layout { display: grid; grid-template-columns: minmax(0,1.08fr) minmax(0,1fr); grid-template-areas:"art title" "art audio" "art context" "art ."; gap: 19px clamp(36px,6vw,92px); padding-top: 21px; align-items: start; max-width: 1540px; margin: auto; }
+.work-title { grid-area: title; min-width: 0; align-self: end; }
+.work-title h1,.brief-lead h1 { font-size: clamp(42px,6.1vw,88px); overflow-wrap: anywhere; }
+.work-kind { font-size: 14px; font-weight: 600; margin-bottom: 5px; }
+.work-art { grid-area: art; background: var(--lemon); overflow: hidden; border-radius: var(--r-lg); border: 3px solid var(--ink); }
+.work-art :is(svg,img) { width: 100%; aspect-ratio: 1.15; object-fit: cover; }
+.work-audio { grid-area: audio; min-width: 0; }
+.work-context { grid-area: context; }
+.work-context h2 { font-size: 23px; margin: 0 0 8px; }
+.work-context p { margin-bottom: 22px; max-width: 54ch; }
+.work-context .card__roles { margin: 0; }
+.case-player { background: var(--paper); border: 3px solid var(--ink); border-radius: var(--r-md); padding: 19px; }
+.case-player strong { font: 900 20px/1.2 var(--font-d); }
+.case-player p { font-size: 14px; color: var(--ink-soft); }
+.case-player__controls { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin: 14px 0 6px; }
+.case-player__controls .btn { padding-inline: 16px; }
+.case-player__controls span { font-size: 13px; font-variant-numeric: tabular-nums; }
+.case-player progress { display: block; appearance: none; width: 100%; height: 6px; margin: 12px 0 4px; border: 0; border-radius: 20px; overflow: hidden; color: var(--ink); background: var(--fog); }
+.case-player progress::-webkit-progress-bar { background: var(--fog); }
+.case-player progress::-webkit-progress-value { background: var(--ink); }
+.case-player progress::-moz-progress-bar { background: var(--ink); }
+.case-player [data-player-status]:empty { display: none; }
+.case-next { border-top: 3px solid var(--ink); background: var(--lemon); padding: 32px var(--gutter); margin: clamp(24px,5vw,64px) calc(-1 * var(--gutter)) calc(-1 * clamp(30px,5vw,68px)); display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.case-next h2 { font-size: clamp(28px,4vw,48px); text-wrap: balance; }
+.case-next .btn { white-space: normal; text-align: center; padding-block: 9px; }
+.work-missing { padding-block: 38px; }
+.work-missing h1 { margin-bottom: 16px; }
+.brief-grid { background: var(--pink); padding: 18px var(--gutter) clamp(36px,6vw,88px); display: grid; grid-template-columns: minmax(0,1fr) minmax(0,612px); gap: 30px clamp(35px,8vw,130px); }
+.brief-lead h1 { margin: 22px 0 18px; max-width: 8em; }
+.brief-lead p { max-width: 37ch; }
+.brief-lead .brief-note { margin-top: 24px; padding-top: 13px; border-top: 2px solid var(--ink); font-size: 15px; }
+.brief-panel { background: var(--paper); margin-top: 38px; padding: 28px; border: 3px solid var(--ink); border-radius: var(--r-lg); min-width: 0; align-self: start; }
+.brief-panel form { display: grid; gap: 16px; margin: 0; }
+.brief-panel .field { display: grid; gap: 5px; min-width: 0; }
+.brief-panel .field label { font-weight: 600; }
+.brief-panel .field :is(input,textarea,select) { border: 2px solid var(--ink); border-radius: 14px; padding: 11px 13px; min-height: 48px; background: var(--paper); width: 100%; max-width: 100%; min-width: 0; font: inherit; }
+.brief-panel textarea { resize: vertical; }
+.brief-panel .field :is(input,textarea,select):focus-visible { background: var(--lemon); }
+.brief-panel .field [aria-invalid=true] { border-color: #B0006F; }
+.brief-panel .opt { font-size: 13px; font-weight: 400; color: var(--ink-soft); }
+.brief-status { color: var(--ink); font-size: 15px; }
+.brief-status:empty { display: none; }
+.brief-status[data-error=true] { color: #B0006F; font-weight: 600; }
+.brief-actions,.brief-reference { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 15px; }
+.brief-reference { background: var(--lemon); border-radius: 12px; padding-inline: 12px; font-size: 14px; }
+.text-action { border: 0; background: transparent; padding: 0 5px; font: 600 14px var(--font-b); min-height: 44px; cursor: pointer; text-decoration: underline; text-underline-offset: 4px; }
+.brief-done h2 { font-size: 40px; margin-bottom: 12px; }
+.brief-done .btn { margin-top: 18px; padding-inline: 16px; }
+@media (max-width: 860px) {
+  .work-layout { gap: 16px; grid-template-columns: minmax(0,1fr); grid-template-areas:"title" "art" "audio" "context"; }
+  .work-art :is(svg,img) { aspect-ratio: 1.65; }
+  .work-art svg { width: 100%; height: min(58vw,380px); }
+  .work-art { border-radius: var(--r-md); }
+  .work-context { margin-top: 7px; }
+  .case-next { flex-direction: column; align-items: flex-start; }
+  .brief-grid { grid-template-columns: minmax(0,1fr); gap: 22px; }
+  .brief-panel { margin-top: 0; padding: 18px; border-radius: var(--r-md); }
+  .brief-lead h1 { margin: 14px 0 12px; }
+  .brief-lead .brief-note { margin-top: 16px; }
+}
+@media (max-width: 390px) {
+  .case-player { padding: 14px; }
+  .case-player__controls .btn { min-height: 46px; font-size: 16px; }
+  .brief-actions .btn { padding-inline: 16px; }
+}
+
